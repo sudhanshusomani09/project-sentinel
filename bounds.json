@@ -1,0 +1,30 @@
+{
+  "room_x": {
+    "min": 3.2,
+    "max": 9.9
+  },
+  "room_y": {
+    "min": 3.1,
+    "max": 9.9
+  },
+  "room_z": {
+    "min": 3.1,
+    "max": 5.0
+  },
+  "fire_x": {
+    "min": 0.5,
+    "max": 9.0
+  },
+  "fire_y": {
+    "min": 0.5,
+    "max": 8.1
+  },
+  "peak_hrr": {
+    "min": 119.8,
+    "max": 2987.0
+  },
+  "fire_load_mj": {
+    "min": 63.5,
+    "max": 1999.1
+  }
+}

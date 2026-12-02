@@ -1,0 +1,23 @@
+[
+  {
+    "Model": "Ridge Regression",
+    "ASET_MAE_s": 14.39,
+    "ASET_RMSE_s": 19.04,
+    "RSET_MAE_s": 2.58,
+    "RSET_RMSE_s": 3.38
+  },
+  {
+    "Model": "Random Forest",
+    "ASET_MAE_s": 9.84,
+    "ASET_RMSE_s": 13.86,
+    "RSET_MAE_s": 1.33,
+    "RSET_RMSE_s": 1.73
+  },
+  {
+    "Model": "PyTorch MLP (Sentinel)",
+    "ASET_MAE_s": 9.19,
+    "ASET_RMSE_s": 14.98,
+    "RSET_MAE_s": 1.64,
+    "RSET_RMSE_s": 2.3
+  }
+]
