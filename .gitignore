@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.fds
+*.s3d
+*.s3d.sz
+*.s3dd
+*.smv
+*.out
+*.sf
+*.restart
+validation_run*
+streamlit_run*
+.DS_Store
