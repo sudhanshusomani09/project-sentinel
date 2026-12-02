@@ -2,7 +2,7 @@
 
 A PyTorch physics surrogate trained on **NIST Fire Dynamics Simulator (FDS)** Large Eddy Simulation (LES) runs to predict life-safety egress metrics (**ASET** and **RSET**) in **~25–50 ms** instead of minutes/hours—complete with **Monte Carlo Dropout uncertainty quantification** and **Out-of-Distribution (OOD) guardrails**.
 
-🔗 **Live Demo:** `[Insert Streamlit Community Cloud URL]`
+🔗 **Live Demo:** `https://project-sentinel-mgxiymorjpkyjut4gbhnot.streamlit.app/`
 
 ![Project Sentinel Demo](assets/demo_in_dist.png) 
 ![OOD Guardrail Warning](assets/demo_ood_guardrail.png)
