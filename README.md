@@ -10,7 +10,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-Live_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://share.streamlit.io)
 [![Physics](https://img.shields.io/badge/Solver-NIST_FDS_(LES)-00599C?style=for-the-badge)](https://pages.nist.gov/fds-smv/)
 
-[**🚀 Live Interactive Demo**](#) · [**📊 Benchmarks**](#-current-scenario--held-out-benchmarks) · [**🧪 Engineering Mistakes & Fixes**](#-engineering-mistakes-bottlenecks--fixes) · [**🗺️ Roadmap**](#-future-scope--roadmap)
+[**🚀 Live Interactive Demo**](https://project-sentinel-mgxiymorjpkyjut4gbhnot.streamlit.app/) · [**📊 Benchmarks**](#benchmarks) · [**🧪 Engineering Mistakes & Fixes**](#mistakes) · [**🗺️ Roadmap**](#roadmap)
 
 </div>
 
@@ -98,6 +98,7 @@ flowchart TD
 
 ---
 
+<a name="mistakes"></a>
 ## 🛠️ 5. Engineering Mistakes, Bottlenecks & Fixes
 
 Every major architectural choice in `v1.0` was forged by diagnosing real mathematical, physical, and ML failures during development:
@@ -112,6 +113,7 @@ Every major architectural choice in `v1.0` was forged by diagnosing real mathema
 
 ---
 
+<a name="benchmarks"></a>
 ## 📊 6. Current Scenario & Held-Out Benchmarks
 
 `Project Sentinel v1.0` is trained on **92 FDS runs** and evaluated on **23 completely unseen FDS simulations** (`seed = 42`), measured strictly in real engineering units (**seconds**) rather than abstract scaled loss:
@@ -170,6 +172,7 @@ Regulators do not blindly certify simulation software—they certify **methodolo
 
 ---
 
+<a name="roadmap"></a>
 ## 🗺️ 9. Future Scope & Roadmap
 
 - [ ] **Phase 1 — Scale Synthetic DOE (115 → 3,000+ Cases):** Orchestrate cloud-parallel FDS sweeps (e.g., `Inductiva.ai` / AWS Batch) using Latin Hypercube Sampling across wider room aspect ratios, ventilation openings (doors/windows), and finer grid resolutions.
