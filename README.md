@@ -20,17 +20,6 @@
 
 ---
 
-## 📌 Table of Contents
-1. [The Problem: "Safety Latency" in Fire Engineering](#-1-the-problem-safety-latency-in-fire-engineering)
-2. [Why NIST FDS (LES) Over RANS & General CFD](#-2-why-nist-fds-les-over-rans--general-cfd)
-3. [Initial Vision vs. Engineering Execution](#-3-initial-vision-vs-engineering-execution)
-4. [System Architecture](#-4-system-architecture)
-5. [Engineering Mistakes, Bottlenecks & Fixes](#-5-engineering-mistakes-bottlenecks--fixes)
-6. [Current Scenario & Held-Out Benchmarks](#-6-current-scenario--held-out-benchmarks)
-7. [Live Out-of-Distribution (OOD) Guardrail Verification](#-7-live-out-of-distribution-ood-guardrail-verification)
-8. [Verification, Validation (V&V) & Trust Framework](#-8-verification-validation-vv--trust-framework)
-9. [Future Scope & Roadmap](#-9-future-scope--roadmap)
-10. [Local Setup & Reproducibility](#-10-local-setup--reproducibility)
 
 ---
 
